@@ -8,3 +8,5 @@ from django.apps import AppConfig
 class DjangoCheckoutExportFromMagentoApiConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
     name = "django_checkout_import_from_magento_api"
+    verbose_name = "Order Import from Magento"
+    is_volkanos = True
