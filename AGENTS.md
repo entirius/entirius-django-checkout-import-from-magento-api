@@ -30,7 +30,7 @@ is an import smoke test (`tests/test_smoke.py`).
 
 ```
 src/django_checkout_import_from_magento_api/
-├── apps.py                 # AppConfig
+├── apps.py                 # AppConfig (is_volkanos=True)
 ├── settings.py             # host-overridable settings (Magento URL/token via getattr)
 ├── models.py               # StatusFromMagento (OneToOne → django_checkout.Order, attempts counter)
 ├── repository.py           # order lookups (by pk / order_id / pretty_id)
