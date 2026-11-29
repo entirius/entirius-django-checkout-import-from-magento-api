@@ -1,6 +1,6 @@
 [project]
 name = "entirius-django-checkout-import-from-magento-api"
-version = "2.0.0"
+version = "2.0.1"
 description = "Order status import from a Magento 2 store into the Entirius checkout over the Magento REST API"
 keywords = ["django", "magento", "magento2", "checkout", "order-status", "ecommerce", "entirius"]
 classifiers = [
