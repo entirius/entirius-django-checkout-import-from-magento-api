@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The label in the Django admin and in the module registry is "Order Status Import from Magento 2" (was "Order Import
+  from Magento"): the module imports order statuses, not orders. Package name, app label and settings are unchanged.
+
 ## 2.0.1 — 2026-11-29
 
 - The app is listed in the module registry: its AppConfig sets `is_volkanos = True`, so django-munin's

@@ -11,4 +11,4 @@ def test_app_is_listed_by_the_module_registry():
     config = apps.get_app_config("django_checkout_import_from_magento_api")
 
     assert getattr(config, "is_volkanos", False) is True
-    assert config.verbose_name == "Order Import from Magento"
+    assert config.verbose_name == "Order Status Import from Magento 2"
